@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Basavaraju Swamy 👋
 
-<!--
-**MaheshSwamy7/MaheshSwamy7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 AI/ML Graduate  
+💻 Python | SQL | AWS | DevOps  
+🚀 Interested in Backend & Cloud Engineering  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+
+---
+
+## 📫 Connect With Me
+- 🔗 [LinkedIn](https://www.linkedin.com/in/j-basavaraju-swamy-693349268)
+- 💻 [GitHub](https://github.com/MaheshSwamy7)
